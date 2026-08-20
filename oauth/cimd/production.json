@@ -1,1 +1,17 @@
-{"placeholder": true}
+{
+  "client_id": "https://cimd.jiniandjacko.com/oauth/cimd/production.json",
+  "client_name": "PiNG! Desktop",
+  "client_uri": "https://ping.jiniandjacko.com",
+  "redirect_uris": [
+    "http://127.0.0.1:51703/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "application_type": "native"
+}
